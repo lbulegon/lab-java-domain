@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lab-java-domain</title>
+    <link rel="stylesheet" th:href="@{/css/site.css}">
+</head>
+<body>
+<main class="page">
+    <section class="hero">
+        <h1>Consulta de Domínio</h1>
+        <p>Laboratório Java — DNS, WHOIS e cache por TTL</p>
+    </section>
+
+    <section class="search">
+        <label class="sr-only" for="domain-input">Domínio</label>
+        <input id="domain-input" type="text" placeholder="Digite o domínio (ex: umbler.com)" autocomplete="off">
+        <button id="search-btn" type="button">Pesquisar</button>
+        <p id="validation-error" class="error-text hidden"></p>
+    </section>
+
+    <section id="result" class="result hidden"></section>
+</main>
+
+<script th:src="@{/js/app.js}"></script>
+</body>
+</html>
